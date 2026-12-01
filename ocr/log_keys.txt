@@ -1,0 +1,31 @@
+page 1 done in 6.2s
+page 2 done in 7.4s
+page 3 done in 7.2s
+page 4 done in 8.1s
+page 5 done in 8.6s
+page 6 done in 8.7s
+ALL DONE
+page 1 done in 8.5s
+page 2 done in 10.3s
+page 3 done in 9.9s
+page 4 done in 12.0s
+page 5 done in 10.0s
+page 6 done in 8.9s
+ALL DONE
+page 1 done in 9.1s
+page 2 done in 11.1s
+page 3 done in 14.7s
+page 4 done in 15.7s
+page 5 done in 16.5s
+page 6 done in 17.4s
+page 7 done in 7.6s
+ALL DONE
+page 1 done in 10.9s
+page 2 done in 13.8s
+page 3 done in 14.2s
+page 4 done in 15.4s
+page 5 done in 17.3s
+page 6 done in 15.5s
+page 7 done in 15.6s
+page 8 done in 12.7s
+ALL DONE
