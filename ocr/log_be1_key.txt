@@ -1,0 +1,7 @@
+nohup: ignoring input
+page 1 done in 6.3s
+page 2 done in 6.7s
+page 3 done in 5.9s
+page 4 done in 5.9s
+page 5 done in 5.9s
+ALL DONE
